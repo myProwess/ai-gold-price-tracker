@@ -1,7 +1,7 @@
 {
   "meta": {
     "location": "Trichy",
-    "last_updated": "2026-12-14T21:20:06Z",
+    "last_updated": "2026-12-16T00:35:38Z",
     "source": "goodreturns.in"
   },
   "datasource": {
@@ -10,41 +10,49 @@
       {
         "metal": "Silver",
         "weight_unit": "1 Gram",
-        "price_today_inr": 170,
-        "price_yesterday_inr": 170,
-        "price_change_inr": 0
+        "price_today_inr": 164.9,
+        "price_yesterday_inr": 165,
+        "price_change_inr": -0.1
       },
       {
         "metal": "Silver",
         "weight_unit": "8 Gram",
-        "price_today_inr": 1360,
-        "price_yesterday_inr": 1360,
-        "price_change_inr": 0
+        "price_today_inr": 1319.2,
+        "price_yesterday_inr": 1320,
+        "price_change_inr": -0.8
       },
       {
         "metal": "Silver",
         "weight_unit": "10 Gram",
-        "price_today_inr": 1700,
-        "price_yesterday_inr": 1700,
-        "price_change_inr": 0
+        "price_today_inr": 1649,
+        "price_yesterday_inr": 1650,
+        "price_change_inr": -1
       },
       {
         "metal": "Silver",
         "weight_unit": "100 Gram",
-        "price_today_inr": 17000,
-        "price_yesterday_inr": 17000,
-        "price_change_inr": 0
+        "price_today_inr": 16490,
+        "price_yesterday_inr": 16500,
+        "price_change_inr": -10
       },
       {
         "metal": "Silver",
         "weight_unit": "1 Kg",
-        "price_today_inr": 170000,
-        "price_yesterday_inr": 170000,
-        "price_change_inr": 0
+        "price_today_inr": 164900,
+        "price_yesterday_inr": 165000,
+        "price_change_inr": -100
       }
     ],
     "gold_history": [],
     "silver_history": [
+      {
+        "date": "Dec 16, 2026",
+        "price_1kg": 164900
+      },
+      {
+        "date": "Dec 15, 2026",
+        "price_1kg": 165000
+      },
       {
         "date": "Dec 14, 2026",
         "price_1kg": 170000
@@ -75,14 +83,6 @@
       },
       {
         "date": "Dec 07, 2026",
-        "price_1kg": 175000
-      },
-      {
-        "date": "Dec 06, 2026",
-        "price_1kg": 175000
-      },
-      {
-        "date": "Dec 05, 2026",
         "price_1kg": 175000
       }
     ]
