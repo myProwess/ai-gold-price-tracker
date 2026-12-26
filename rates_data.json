@@ -1,7 +1,7 @@
 {
   "meta": {
     "location": "Trichy",
-    "last_updated": "2026-12-25T11:41:31Z",
+    "last_updated": "2026-12-26T11:10:30Z",
     "source": "goodreturns.in"
   },
   "datasource": {
@@ -11,40 +11,44 @@
         "metal": "Silver",
         "weight_unit": "1 Gram",
         "price_today_inr": 165,
-        "price_yesterday_inr": 160,
-        "price_change_inr": 5
+        "price_yesterday_inr": 165,
+        "price_change_inr": 0
       },
       {
         "metal": "Silver",
         "weight_unit": "8 Gram",
         "price_today_inr": 1320,
-        "price_yesterday_inr": 1280,
-        "price_change_inr": 40
+        "price_yesterday_inr": 1320,
+        "price_change_inr": 0
       },
       {
         "metal": "Silver",
         "weight_unit": "10 Gram",
         "price_today_inr": 1650,
-        "price_yesterday_inr": 1600,
-        "price_change_inr": 50
+        "price_yesterday_inr": 1650,
+        "price_change_inr": 0
       },
       {
         "metal": "Silver",
         "weight_unit": "100 Gram",
         "price_today_inr": 16500,
-        "price_yesterday_inr": 16000,
-        "price_change_inr": 500
+        "price_yesterday_inr": 16500,
+        "price_change_inr": 0
       },
       {
         "metal": "Silver",
         "weight_unit": "1 Kg",
         "price_today_inr": 165000,
-        "price_yesterday_inr": 160000,
-        "price_change_inr": 5000
+        "price_yesterday_inr": 165000,
+        "price_change_inr": 0
       }
     ],
     "gold_history": [],
     "silver_history": [
+      {
+        "date": "Dec 26, 2026",
+        "price_1kg": 165000
+      },
       {
         "date": "Dec 25, 2026",
         "price_1kg": 165000
@@ -79,10 +83,6 @@
       },
       {
         "date": "Dec 17, 2026",
-        "price_1kg": 165000
-      },
-      {
-        "date": "Dec 16, 2026",
         "price_1kg": 165000
       }
     ]
