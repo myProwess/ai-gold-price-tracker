@@ -1,7 +1,7 @@
 {
   "meta": {
     "location": "Trichy",
-    "last_updated": "2026-12-26T11:10:30Z",
+    "last_updated": "2026-12-27T11:19:17Z",
     "source": "goodreturns.in"
   },
   "datasource": {
@@ -46,6 +46,10 @@
     "gold_history": [],
     "silver_history": [
       {
+        "date": "Dec 27, 2026",
+        "price_1kg": 165000
+      },
+      {
         "date": "Dec 26, 2026",
         "price_1kg": 165000
       },
@@ -79,10 +83,6 @@
       },
       {
         "date": "Dec 18, 2026",
-        "price_1kg": 165000
-      },
-      {
-        "date": "Dec 17, 2026",
         "price_1kg": 165000
       }
     ]
